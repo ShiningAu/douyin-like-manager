@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "抖音“喜欢”批量删除工具",
+  "version": "0.8.0",
+  "description": "仅在个人喜欢列表使用官方批量管理。核对账号和范围后，自动分批取消喜欢。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.douyin.com/*"
+      ],
+      "js": [
+        "selectors.js",
+        "automation.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "抖音“喜欢”批量删除工具",
+    "default_popup": "popup.html"
+  }
+}

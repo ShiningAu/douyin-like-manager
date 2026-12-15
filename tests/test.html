@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><title>本地模拟</title>
+<style>#scroll{overflow:auto;height:120px}li{height:30px}li>div{display:inline-block;margin-left:24px}.semi-checkbox-inner-display{display:inline-block;height:16px;width:16px;background:blue}</style>
+<pre id="report"></pre><main></main>
+<script src="../extension/selectors.js"></script><script src="automation.local.js"></script><script>const original=Element.prototype.attachShadow;Element.prototype.attachShadow=function(opts){window.panel=original.call(this,opts);return panel}</script><script src="../extension/content.js"></script><script src="suite.js"></script>
